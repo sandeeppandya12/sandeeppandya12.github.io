@@ -4,230 +4,480 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sandeep Pandya | Ruby on Rails Developer</title>
-<meta name="description" content="Sandeep Pandya, Ruby on Rails developer with 3.5 years building production web apps for restaurant management, talent marketplace and healthcare-rehabilitation.">
+<meta name="description" content="Sandeep Pandya is a Ruby on Rails developer with 3.5 years of experience building production SaaS and web applications: REST APIs, PostgreSQL, Sidekiq, AWS.">
+<meta name="theme-color" content="#0e1322">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sandeep Pandya | Ruby on Rails Developer">
+<meta property="og:description" content="3.5 years building production Rails applications for restaurant management, talent marketplace and healthcare rehabilitation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d42a3c'/%3E%3Cpath d='M26 20 14 32l12 12M38 20l12 12-12 12' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sandeep Pandya","jobTitle":"Ruby on Rails Developer","email":"mailto:pandyasandeep143@gmail.com","url":"https://sandeeppandya12.github.io","address":{"@type":"PostalAddress","addressLocality":"Indore","addressCountry":"IN"},"sameAs":["https://github.com/sandeeppandya12","https://linkedin.com/in/sandeep-pandya-89612a274"]}
+</script>
 <style>
 :root{
-  --paper:#fbfaf7; --ink:#1d1b20; --muted:#5c5963; --rule:#dcd8d0;
-  --ruby:#a3162a; --chip:#efece6; --term:#1d1c22; --term-ink:#e8e6df; --term-dim:#8d8a94; --term-link:#ffb4a8;
+  --navy:#0e1322; --navy-2:#161d33; --line-d:#2a3350;
+  --paper:#f6f5f1; --card:#ffffff; --ink:#1a2033; --muted:#5a6277; --line:#e2dfd7;
+  --ruby:#d42a3c; --ruby-d:#a3162a; --chip:#f1efe9;
   --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--sans)}
-a{color:var(--ruby);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--ruby);outline-offset:3px;border-radius:2px}
-.wrap{max-width:820px;margin:0 auto;padding:56px 24px 72px}
-.where{color:var(--muted);margin:0 0 8px}
-h1{font:700 clamp(44px,8vw,72px)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 18px}
-.lede{font-size:21px;line-height:1.5;max-width:62ch;margin:0 0 36px}
-h2{font:700 30px/1.2 var(--serif);margin:72px 0 6px;padding-top:20px;border-top:2px solid var(--ink)}
-.sub{color:var(--muted);margin:0 0 28px;max-width:62ch}
-h3{font:700 22px/1.3 var(--serif);margin:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17.5px/1.62 var(--sans)}
+a{color:var(--ruby-d);text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--ruby);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(14,19,34,.96);border-bottom:1px solid var(--line-d)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{color:#fff;text-decoration:none;font:700 19px var(--serif)}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+.nav ul a{color:#c9cfe2;text-decoration:none;font-size:16px}
+.nav ul a:hover{color:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 0}
+.hero-grid>*,.about>*{min-width:0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font:700 clamp(42px,6.2vw,68px)/1.04 var(--serif);letter-spacing:-.02em;margin:0 0 6px}
+.role{font:600 clamp(20px,2.6vw,26px)/1.3 var(--serif);color:#ff9aa5;margin:0 0 20px}
+.hero p.lead{font-size:19.5px;line-height:1.55;color:#d5daea;max-width:52ch;margin:0 0 28px}
+.meta{color:#9aa3be;font-size:16px;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 22px;border-radius:6px;font-weight:600;text-decoration:none;font-size:17px}
+.btn.primary{background:var(--ruby);color:#fff}
+.btn.primary:hover{background:#e23b4d}
+.btn.ghost{border:1.5px solid #4a5578;color:#fff}
+.btn.ghost:hover{border-color:#fff}
 
 /* signature element: rails routes */
-.term{background:var(--term);color:var(--term-ink);border-radius:6px;padding:18px 20px;font:400 14px/1.7 var(--mono);overflow-x:auto}
-.term .cmd{margin:0 0 10px;color:var(--term-dim)}
-.term .cmd b{color:var(--term-ink);font-weight:600}
-.term table{border-collapse:collapse;min-width:640px;width:100%}
-.term th{font-weight:600;text-align:left;color:var(--term-dim);padding:2px 18px 6px 0;border-bottom:1px solid #3a3842}
-.term td{padding:2px 18px 2px 0;white-space:nowrap}
-.term a{color:var(--term-link)}
-.term .note td{color:var(--term-dim);padding-bottom:8px}
+.term{background:#090d19;border:1px solid var(--line-d);border-radius:10px;overflow:hidden;font:400 13.5px/1.7 var(--mono);color:#e6e9f4}
+.term-bar{display:flex;gap:7px;padding:11px 14px;background:var(--navy-2);border-bottom:1px solid var(--line-d)}
+.term-bar i{width:11px;height:11px;border-radius:50%;background:#3a4466}
+.term-body{padding:16px 18px;overflow-x:auto}
+.term .cmd{margin:0 0 10px;color:#8b94b3}
+.term .cmd b{color:#fff;font-weight:600}
+.term table{border-collapse:collapse;min-width:430px;width:100%}
+.term th{font-weight:600;text-align:left;color:#8b94b3;padding:2px 16px 6px 0;border-bottom:1px solid var(--line-d)}
+.term td{padding:2px 16px 2px 0;white-space:nowrap}
+.term a{color:#ff9aa5}
+.term .note td{color:#79829f;padding-bottom:8px}
 
-/* entries */
-.entry{padding:26px 0;border-bottom:1px solid var(--rule)}
-.entry:last-child{border-bottom:0}
-.kind{color:var(--muted);margin:2px 0 10px}
-.entry p{margin:0 0 10px;max-width:68ch}
-.entry ul{margin:10px 0 0;padding-left:20px;max-width:68ch}
-.entry li{margin:0 0 7px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0!important;margin:14px 0 0!important}
-.tags li{background:var(--chip);border-radius:3px;padding:1px 9px;font-size:15px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid var(--line-d)}
+.stat{padding:26px 20px 28px 0}
+.stat+.stat{padding-left:24px;border-left:1px solid var(--line-d)}
+.stat b{display:block;font:700 38px/1.1 var(--serif);color:#fff}
+.stat span{color:#9aa3be;font-size:16px}
 
-/* experience timeline: a real sequence */
-.jobs{list-style:none;margin:0;padding:0}
-.job{display:grid;grid-template-columns:150px 1fr;gap:6px 28px;padding:26px 0;border-bottom:1px solid var(--rule)}
-.job:last-child{border-bottom:0}
-.when{color:var(--muted);font-size:16px;padding-top:4px}
-.job ul{margin:12px 0 0;padding-left:20px;max-width:66ch}
-.job li{margin:0 0 7px}
-.org{color:var(--muted);margin:2px 0 0}
-.win{margin:12px 0 0;font-weight:600}
+/* sections */
+section{padding:84px 0 0}
+section:last-of-type{padding-bottom:0}
+h2{font:700 clamp(30px,4vw,38px)/1.15 var(--serif);letter-spacing:-.01em;margin:0 0 8px}
+.sub{color:var(--muted);max-width:64ch;margin:0 0 36px}
+h3{font:700 21px/1.3 var(--serif);margin:0}
 
-/* skills */
-dl{margin:0}
-.row{display:grid;grid-template-columns:230px 1fr;gap:4px 28px;padding:11px 0;border-bottom:1px solid var(--rule)}
-dt{font-weight:600}
-dd{margin:0}
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about p{margin:0 0 14px;max-width:66ch}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 22px;align-self:start}
+.facts div{padding:13px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt{font-weight:700}
+.facts dd{margin:0;color:var(--muted)}
+.facts{margin:0}
 
-.contact a{display:inline-block;margin:0 22px 8px 0}
-.facts p{margin:0 0 4px}
-footer{margin-top:64px;color:var(--muted);font-size:15px}
+/* tech stack */
+.stack{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 22px 18px}
+.panel.wide{grid-column:1/-1}
+.panel h3{font-size:18px;margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--chip)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
+.chips li{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-weight:600;font-size:16px}
+.chips i{font-size:21px;line-height:1}
+.chips .dot{width:9px;height:9px;border-radius:50%;background:var(--ruby)}
 
-@media (max-width:640px){
+/* work */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.proj{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--ruby);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.proj .kind{color:var(--muted);margin:3px 0 12px}
+.proj p{margin:0 0 10px}
+.proj ul.pts{margin:6px 0 0;padding-left:20px}
+.proj ul.pts li{margin:0 0 7px}
+.proj .links{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:14px 0 0;padding:0}
+.proj .links a{font-weight:600}
+.proj .chips{margin-top:auto;padding-top:16px}
+.proj .chips li{font-size:15px;padding:3px 10px;font-weight:600}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 30px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 38px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-39px;top:7px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--ruby)}
+.when{color:var(--muted);font-size:16px;margin:0 0 2px}
+.org{color:var(--ruby-d);font-weight:700;margin:2px 0 10px}
+.tl ul{margin:0;padding-left:20px;max-width:72ch}
+.tl ul li{padding:0;margin:0 0 7px}
+.tl ul li::before{display:none}
+
+/* contact */
+.contact{margin-top:84px;background:var(--navy);color:#fff;padding:72px 0}
+.contact h2{color:#fff}
+.contact .sub{color:#b4bcd4}
+.mail{font:700 clamp(22px,4vw,34px)/1.2 var(--serif);color:#fff;text-decoration-color:var(--ruby)}
+.contact .btns{margin-top:28px}
+footer{background:#090d19;color:#8b94b3;padding:22px 0;font-size:15px}
+
+@media (max-width:900px){
+  .hero-grid,.about,.stack,.cards{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){padding-left:0;border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line-d)}
+}
+@media (max-width:560px){
   body{font-size:17px}
-  .job,.row{grid-template-columns:1fr}
-  .wrap{padding-top:36px}
+  .hero{padding-top:44px}
+  section{padding-top:64px}
+  .nav ul{gap:2px 16px}
+  .proj{padding:20px}
+  .stat{padding:20px 10px 22px 0;min-width:0}
+  .stat+.stat{padding-left:16px}
+  .stat b{font-size:27px}
+  .stat span{font-size:15px}
 }
 </style>
 </head>
 <body>
-<main class="wrap">
 
-<p class="where">Indore, India</p>
-<h1>Sandeep Pandya</h1>
-<p class="lede">Ruby on Rails developer with 3.5 years of experience building and scaling production web applications for restaurant management, a talent marketplace, and healthcare rehabilitation.</p>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Sandeep Pandya</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stack">Tech stack</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
-<div class="term" role="region" aria-label="Site sections as a Rails routes table">
-  <p class="cmd">$ <b>bin/rails routes -g sandeep</b></p>
-  <table>
-    <thead><tr><th>Prefix</th><th>Verb</th><th>URI</th><th>Controller#Action</th></tr></thead>
-    <tbody>
-      <tr><td>work</td><td>GET</td><td><a href="#work">/work</a></td><td>projects#index</td></tr>
-      <tr class="note"><td></td><td></td><td colspan="2"># Platter, Bharat Stage, The Manner, Neil-Proclaim</td></tr>
-      <tr><td>career</td><td>GET</td><td><a href="#experience">/experience</a></td><td>career#timeline</td></tr>
-      <tr class="note"><td></td><td></td><td colspan="2"># 3 companies, since Apr 2023</td></tr>
-      <tr><td>skills</td><td>GET</td><td><a href="#skills">/skills</a></td><td>stack#index</td></tr>
-      <tr class="note"><td></td><td></td><td colspan="2"># Rails, Python, PostgreSQL, Sidekiq, AWS</td></tr>
-      <tr><td>contact</td><td>POST</td><td><a href="#contact">/contact</a></td><td>hello#create</td></tr>
-      <tr class="note"><td></td><td></td><td colspan="2"># pandyasandeep143@gmail.com</td></tr>
-    </tbody>
-  </table>
+<main id="top">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>Sandeep Pandya</h1>
+        <p class="role">Ruby on Rails developer</p>
+        <p class="lead">I build and scale production web applications: REST APIs, background jobs, payments, real-time chat, and the databases behind them. 3.5 years across restaurant management, a talent marketplace, and healthcare rehabilitation.</p>
+        <p class="meta">Based in Indore, India. Working knowledge of Python.</p>
+        <div class="btns">
+          <a class="btn primary" href="#work">See my work</a>
+          <!-- <a class="btn ghost" href="Sandeep_Pandya_Rails_Python.pdf">Download resume</a> -->
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="term" role="region" aria-label="Site sections as a Rails routes table">
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="term-body">
+          <p class="cmd">$ <b>bin/rails routes -g sandeep</b></p>
+          <table>
+            <thead><tr><th>Prefix</th><th>Verb</th><th>URI</th><th>Controller#Action</th></tr></thead>
+            <tbody>
+              <tr><td>stack</td><td>GET</td><td><a href="#stack">/stack</a></td><td>skills#index</td></tr>
+              <tr class="note"><td></td><td></td><td colspan="2"># Rails, Python, PostgreSQL, AWS</td></tr>
+              <tr><td>work</td><td>GET</td><td><a href="#work">/work</a></td><td>projects#index</td></tr>
+              <tr class="note"><td></td><td></td><td colspan="2"># Platter, Bharat Stage, 2 more</td></tr>
+              <tr><td>career</td><td>GET</td><td><a href="#experience">/experience</a></td><td>career#timeline</td></tr>
+              <tr class="note"><td></td><td></td><td colspan="2"># 3 companies, since Apr 2023</td></tr>
+              <tr><td>contact</td><td>POST</td><td><a href="#contact">/contact</a></td><td>hello#create</td></tr>
+              <tr class="note"><td></td><td></td><td colspan="2"># pandyasandeep143@gmail.com</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>3.5 years</b><span>Building Rails applications</span></div>
+      <div class="stat"><b>30%</b><span>Faster response time at Deqode</span></div>
+      <div class="stat"><b>4 products</b><span>Shipped to production</span></div>
+      <div class="stat"><b>3 companies</b><span>Product and services teams</span></div>
+    </div>
+  </div>
 </div>
 
-<h2 id="about">About</h2>
-<p class="sub">Skilled in RESTful API design, PostgreSQL/MySQL database optimization, and background job processing with Sidekiq and Redis. Improved application response time by 30% through query optimization and caching. Experienced leading small development teams, implementing CI/CD pipelines, and integrating third-party services including payment gateways, real-time chat, and authentication. Working knowledge of Python, and daily use of AI coding assistants (Claude Code, Cursor). Focused on delivering scalable, secure, and user-centered software.</p>
-
-<h2 id="work">Work</h2>
-<p class="sub">Products I have built or worked on, from a live restaurant POS to a casting marketplace.</p>
-
-<article class="entry">
-  <h3>Platter</h3>
-  <p class="kind"><a href="https://plattermanagement.com">Restaurant management POS</a></p>
-  <p>A live, production multi-location restaurant management platform handling order processing, table and floorplan management, and menu operations for restaurant staff.</p>
-  <ul>
-    <li>Designed and integrated revenue and operations reporting dashboards, consolidating daily, weekly, and monthly performance data across multiple restaurant locations.</li>
-    <li>Built server-rendered UI components for real-time operational data, including interactive table layouts (merge, split, transfer) and floorplan-based seating views, with efficient navigation and filtering.</li>
-  </ul>
-</article>
-
-<article class="entry">
-  <h3>Bharat Stage</h3>
-  <p class="kind"><a href="https://bharatstage.com">bharatstage.com</a>, talent and casting platform</p>
-  <p>A casting and talent-discovery marketplace connecting actors, directors, writers, and crew across the Indian film industry directly with filmmakers, producers, and casting directors through verified, portfolio-driven profiles, removing reliance on unverified agents and middlemen.</p>
-  <ul>
-    <li>Implemented secure authentication (email/phone verification, 2FA) and real-time audio/video calling using CometChat, enabling direct communication between talent and filmmakers.</li>
-    <li>Built profile creation with rich media uploads (portfolios, reels, headshots) and job reminders, giving talent a direct channel to showcase work to casting decision-makers.</li>
-    <li>Integrated Razorpay for platform payment processing.</li>
-    <li>Built an admin console for user/role management and content moderation, plus notification modules with in-app and email alerts.</li>
-  </ul>
-  <ul class="tags" aria-label="Technologies"><li>Rails</li><li>CometChat</li><li>Razorpay</li><li>2FA</li></ul>
-</article>
-
-<article class="entry">
-  <h3>The Manner</h3>
-  <p class="kind">Dating application for iOS and Android</p>
-  <ul>
-    <li>Contributed to a cross-platform dating application with an admin panel for managing user data and app functionality.</li>
-    <li>Built active-admin interfaces for backend management and a secure password-recovery system to streamline user access.</li>
-  </ul>
-</article>
-
-<article class="entry">
-  <h3>Neil-Proclaim</h3>
-  <p class="kind">Rehabilitation management platform</p>
-  <ul>
-    <li>Led a team of two junior developers to build a rehabilitation-management web platform from scratch for care clients and case managers to track recovery progress end-to-end.</li>
-    <li>Implemented user authentication, role-based access control, and goal/task tracking, plus real-time messaging via Text Local.</li>
-    <li>Designed in-app notifications, admin interfaces, and a secure password-recovery system.</li>
-  </ul>
-</article>
-
-<h2 id="experience">Experience</h2>
-<p class="sub">Three roles, all building Ruby on Rails applications.</p>
-
-<ol class="jobs">
-  <li class="job">
-    <div class="when">Sep 2025 to Sep 2026<br>Ahmedabad</div>
-    <div>
-      <h3>Full Stack Product Developer</h3>
-      <p class="org">Platter Management</p>
-      <ul>
-        <li>Enhanced a live, production restaurant-management platform POS (multi-location order, table, floorplan, and menu management) by resolving critical bugs and improving stability, scalability, and usability for restaurant staff.</li>
-        <li>Built dynamic, server-rendered UI components reflecting real-time operational data, including interactive table layouts and floorplan-based seating views.</li>
-        <li>Designed and integrated revenue and operations reporting dashboards to support business decision-making across locations.</li>
-        <li>Modified ActiveRecord queries and model associations to support new feature rollouts across the platform while preserving data integrity.</li>
-        <li>Executed database migrations and live schema changes with a structured process to prevent data loss during deployment.</li>
-        <li>Implemented Intercom's Fin AI Agent for customer support, connecting it to centralized support documentation so knowledge updates propagate automatically without editing individual bot flows. Used Fin's content-gap insights to identify undocumented issues and prioritize article updates, reducing manual support-maintenance effort.</li>
-      </ul>
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="sub">Backend-minded, product-focused, and comfortable across the stack.</p>
+    <div class="about">
+      <div>
+        <p>I am a Ruby on Rails developer who builds and scales production web applications across restaurant management, a talent marketplace, and healthcare rehabilitation.</p>
+        <p>I am skilled in RESTful API design, PostgreSQL and MySQL optimization, and background job processing with Sidekiq and Redis. At Deqode, I improved application response time by 30% through query optimization, indexing, and caching.</p>
+        <p>I have led a small development team, set up CI/CD pipelines, and integrated third-party services including payment gateways, real-time chat, and authentication. I also have working knowledge of Python, and I use AI coding assistants (Claude Code, Cursor) daily.</p>
+        <p>I focus on delivering scalable, secure, and user-centered software.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Location</dt><dd>Indore, India</dd></div>
+        <div><dt>Experience</dt><dd>3.5 years, Ruby on Rails</dd></div>
+        <div><dt>Education</dt><dd>B.Sc. Computer Science, Future Vision College, Ujjain</dd></div>
+        <div><dt>Languages</dt><dd>English (full professional), Hindi (native)</dd></div>
+      </dl>
     </div>
-  </li>
-  <li class="job">
-    <div class="when">Jun 2024 to Jul 2025<br>Indore</div>
-    <div>
-      <h3>Solution Engineer</h3>
-      <p class="org">Deqode</p>
-      <ul>
-        <li>Analyzed, designed, and developed Ruby on Rails web and mobile applications across the full software development lifecycle.</li>
-        <li>Improved application response time by 30% through query optimization, database indexing, and background job processing with Sidekiq and Redis.</li>
-        <li>Deployed and scaled web applications on AWS EC2 and S3, and managed containerized services via ECR and ECS for efficient, repeatable deployment.</li>
-        <li>Collaborated cross-functionally with QA engineers and product managers to deliver high-quality software on schedule.</li>
-      </ul>
-    </div>
-  </li>
-  <li class="job">
-    <div class="when">Apr 2023 to May 2024<br>Indore</div>
-    <div>
-      <h3>Ruby on Rails Developer</h3>
-      <p class="org">Simply Alliance Software Solutions</p>
-      <ul>
-        <li>Developed and maintained Ruby on Rails applications with a focus on performance, responsiveness, and security across the full SDLC.</li>
-        <li>Designed relational database schemas using PostgreSQL, MySQL, and SQLite3 to support scalable application data models.</li>
-        <li>Implemented CI/CD pipelines with GitHub Actions, integrating RuboCop and Brakeman for automated code quality and security scanning.</li>
-        <li>Tested and validated RESTful APIs using Postman to ensure reliability prior to deployment.</li>
-      </ul>
-    </div>
-  </li>
-  <li class="job">
-    <div class="when">Jul 2016 to Jun 2019<br>Ujjain, MP</div>
-    <div>
-      <h3>Bachelor of Science, Computer Science</h3>
-      <p class="org">Future Vision College</p>
-    </div>
-  </li>
-</ol>
+  </div>
+</section>
 
-<h2 id="skills">Skills</h2>
-<p class="sub">The tools I use, grouped by what they do.</p>
-<dl>
-  <div class="row"><dt>Languages</dt><dd>Ruby, Python, JavaScript, TypeScript, SQL, HTML/CSS</dd></div>
-  <div class="row"><dt>Core concepts</dt><dd>Object-Oriented Programming (OOP), RESTful API design</dd></div>
-  <div class="row"><dt>Frameworks and libraries</dt><dd>Ruby on Rails, React, TanStack Query, Zustand, Ant Design</dd></div>
-  <div class="row"><dt>Databases</dt><dd>PostgreSQL, MySQL, SQLite3</dd></div>
-  <div class="row"><dt>API development</dt><dd>RESTful APIs, GraphQL, Postman, Bruno</dd></div>
-  <div class="row"><dt>Background processing and caching</dt><dd>Sidekiq, Redis</dd></div>
-  <div class="row"><dt>Cloud and DevOps</dt><dd>AWS (EC2, S3, ECR, ECS), Docker, GitHub Actions, CI/CD</dd></div>
-  <div class="row"><dt>Testing and code quality</dt><dd>RSpec, Minitest, RuboCop, Brakeman</dd></div>
-  <div class="row"><dt>Third-party integrations</dt><dd>Razorpay, CometChat, Text Local, MinIO, SMTP, Twilio, Intercom Fin AI Agent</dd></div>
-  <div class="row"><dt>Tools</dt><dd>Git, GitHub, Claude Code, Cursor AI</dd></div>
-  <div class="row"><dt>Spoken languages</dt><dd>English (full professional proficiency), Hindi (native)</dd></div>
-</dl>
+<section id="stack">
+  <div class="wrap">
+    <h2>Tech stack</h2>
+    <p class="sub">The languages, frameworks, and tools I use to build and ship production software.</p>
+    <div class="stack">
 
-<h2 id="contact">Contact</h2>
-<p class="sub">Looking for a Rails developer? Send me a message.</p>
-<p class="contact">
-  <a href="mailto:pandyasandeep143@gmail.com">Email me</a>
-  <a href="https://linkedin.com/in/sandeep-pandya-89612a274">LinkedIn</a>
-  <a href="https://github.com/sandeeppandya12">GitHub</a>
-</p>
+      <div class="panel">
+        <h3>Languages</h3>
+        <ul class="chips">
+          <li><i class="devicon-ruby-plain colored"></i>Ruby</li>
+          <li><i class="devicon-python-plain colored"></i>Python</li>
+          <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+          <li><i class="devicon-typescript-plain colored"></i>TypeScript</li>
+          <li><span class="dot"></span>SQL</li>
+          <li><i class="devicon-html5-plain colored"></i>HTML/CSS</li>
+        </ul>
+      </div>
 
-<footer>Sandeep Pandya, 2026. Hand-built page hosted on GitHub Pages.</footer>
+      <div class="panel">
+        <h3>Frameworks and libraries</h3>
+        <ul class="chips">
+          <li><i class="devicon-rails-plain colored"></i>Ruby on Rails</li>
+          <li><i class="devicon-react-original colored"></i>React</li>
+          <li><span class="dot"></span>TanStack Query</li>
+          <li><span class="dot"></span>Zustand</li>
+          <li><span class="dot"></span>Ant Design</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Databases</h3>
+        <ul class="chips">
+          <li><i class="devicon-postgresql-plain colored"></i>PostgreSQL</li>
+          <li><i class="devicon-mysql-plain colored"></i>MySQL</li>
+          <li><i class="devicon-sqlite-plain colored"></i>SQLite3</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>API development</h3>
+        <ul class="chips">
+          <li><span class="dot"></span>RESTful APIs</li>
+          <li><i class="devicon-graphql-plain colored"></i>GraphQL</li>
+          <li><i class="devicon-postman-plain colored"></i>Postman</li>
+          <li><span class="dot"></span>Bruno</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Background processing and caching</h3>
+        <ul class="chips">
+          <li><span class="dot"></span>Sidekiq</li>
+          <li><i class="devicon-redis-plain colored"></i>Redis</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Cloud and DevOps</h3>
+        <ul class="chips">
+          <li><i class="devicon-amazonwebservices-plain-wordmark colored"></i>AWS: EC2, S3, ECR, ECS</li>
+          <li><i class="devicon-docker-plain colored"></i>Docker</li>
+          <li><i class="devicon-githubactions-plain colored"></i>GitHub Actions</li>
+          <li><span class="dot"></span>CI/CD</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Testing and code quality</h3>
+        <ul class="chips">
+          <li><span class="dot"></span>RSpec</li>
+          <li><span class="dot"></span>Minitest</li>
+          <li><span class="dot"></span>RuboCop</li>
+          <li><span class="dot"></span>Brakeman</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Core concepts</h3>
+        <ul class="chips">
+          <li><span class="dot"></span>Object-oriented programming</li>
+          <li><span class="dot"></span>RESTful API design</li>
+        </ul>
+      </div>
+
+      <div class="panel wide">
+        <h3>Third-party integrations</h3>
+        <ul class="chips">
+          <li><span class="dot"></span>Razorpay</li>
+          <li><span class="dot"></span>CometChat</li>
+          <li><span class="dot"></span>Text Local</li>
+          <li><span class="dot"></span>MinIO</li>
+          <li><span class="dot"></span>SMTP</li>
+          <li><span class="dot"></span>Twilio</li>
+          <li><span class="dot"></span>Intercom Fin AI Agent</li>
+        </ul>
+      </div>
+
+      <div class="panel wide">
+        <h3>Tools</h3>
+        <ul class="chips">
+          <li><i class="devicon-git-plain colored"></i>Git</li>
+          <li><i class="devicon-github-original"></i>GitHub</li>
+          <li><span class="dot"></span>Claude Code</li>
+          <li><span class="dot"></span>Cursor AI</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+    <p class="sub">Products I have built or worked on, from a live restaurant POS to a casting marketplace.</p>
+    <div class="cards">
+
+      <article class="proj">
+        <h3>Platter</h3>
+        <p class="kind">Restaurant POS: Android and iOS tablet apps, plus a web admin</p>
+        <p>A live, production multi-location restaurant management platform handling order processing, table and floorplan management, and menu operations for restaurant staff.</p>
+        <ul class="pts">
+          <li>Designed and integrated revenue and operations reporting dashboards, consolidating daily, weekly, and monthly performance data across multiple restaurant locations.</li>
+          <li>Built server-rendered UI components for real-time operational data, including interactive table layouts (merge, split, transfer) and floorplan-based seating views.</li>
+        </ul>
+                <ul class="links" aria-label="Platter links">
+          <li><a href="https://plattermanagement.com/">Website</a></li>
+          <li><a href="https://apps.apple.com/app/id6504882924">iOS app (App Store)</a></li>
+          <!-- Add when you have it: <li><a href="PASTE_GOOGLE_PLAY_LINK_HERE">Android app (Google Play)</a></li> -->
+          <li><a href="https://admin.plattermanagement.com/">Web admin (login)</a></li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Ruby</li><li>Rails</li><li>ActiveRecord</li><li>PostgreSQL</li><li>GraphQL</li><li>React</li><li>TypeScript</li><li>TanStack Query</li><li>Intercom Fin</li></ul>
+      </article>
+
+      <article class="proj">
+        <h3>Bharat Stage</h3>
+        <p class="kind"><a href="https://bharatstage.com">bharatstage.com</a>, talent and casting platform</p>
+        <p>A casting and talent-discovery marketplace connecting actors, directors, writers, and crew across the Indian film industry directly with filmmakers, producers, and casting directors through verified, portfolio-driven profiles.</p>
+        <ul class="pts">
+          <li>Implemented secure authentication (email/phone verification, 2FA) and real-time audio/video calling using CometChat.</li>
+          <li>Built profile creation with rich media uploads (portfolios, reels, headshots) and job reminders.</li>
+          <li>Integrated Razorpay for platform payment processing.</li>
+          <li>Built an admin console for user/role management and content moderation, plus in-app and email notifications.</li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Ruby</li><li>Rails</li><li>Active Admin</li><li>CometChat</li><li>Razorpay</li><li>2FA</li><li>Twilio</li><li>AWS</li><li>Docker</li></ul>
+      </article>
+
+      <article class="proj">
+        <h3>The Manner</h3>
+        <p class="kind">Dating application for iOS and Android</p>
+        <ul class="pts">
+          <li>Contributed to a cross-platform dating application with an admin panel for managing user data and app functionality.</li>
+          <li>Built active-admin interfaces for backend management and a secure password-recovery system to streamline user access.</li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Ruby</li><li>Rails</li><li>Active Admin</li><li>Devise</li></ul>
+      </article>
+
+      <article class="proj">
+        <h3>Neil-Proclaim</h3>
+        <p class="kind">Rehabilitation management platform</p>
+        <ul class="pts">
+          <li>Led a team of two junior developers to build a rehabilitation-management web platform from scratch for care clients and case managers to track recovery progress end-to-end.</li>
+          <li>Implemented user authentication, role-based access control, and goal/task tracking, plus real-time messaging via Text Local.</li>
+          <li>Designed in-app notifications, admin interfaces, and a secure password-recovery system.</li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Ruby</li><li>Rails</li><li>Text Local</li><li>RBAC</li><li>JWT</li></ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Three roles, all building Ruby on Rails applications.</p>
+    <ol class="tl">
+      <li>
+        <p class="when">Sep 2025 to Sep 2026 &middot; Ahmedabad</p>
+        <h3>Full Stack Product Developer</h3>
+        <p class="org">Platter Management</p>
+        <ul>
+          <li>Enhanced a live, production restaurant-management platform POS (multi-location order, table, floorplan, and menu management) by resolving critical bugs and improving stability, scalability, and usability for restaurant staff.</li>
+          <li>Built dynamic, server-rendered UI components reflecting real-time operational data, including interactive table layouts and floorplan-based seating views.</li>
+          <li>Designed and integrated revenue and operations reporting dashboards to support business decision-making across locations.</li>
+          <li>Modified ActiveRecord queries and model associations to support new feature rollouts across the platform while preserving data integrity.</li>
+          <li>Executed database migrations and live schema changes with a structured process to prevent data loss during deployment.</li>
+          <li>Implemented Intercom's Fin AI Agent for customer support, connecting it to centralized support documentation so knowledge updates propagate automatically without editing individual bot flows. Used Fin's content-gap insights to identify undocumented issues and prioritize article updates, reducing manual support-maintenance effort.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Jun 2024 to Jul 2025 &middot; Indore</p>
+        <h3>Solution Engineer</h3>
+        <p class="org">Deqode</p>
+        <ul>
+          <li>Analyzed, designed, and developed Ruby on Rails web and mobile applications across the full software development lifecycle.</li>
+          <li>Improved application response time by 30% through query optimization, database indexing, and background job processing with Sidekiq and Redis.</li>
+          <li>Deployed and scaled web applications on AWS EC2 and S3, and managed containerized services via ECR and ECS for efficient, repeatable deployment.</li>
+          <li>Collaborated cross-functionally with QA engineers and product managers to deliver high-quality software on schedule.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Apr 2023 to May 2024 &middot; Indore</p>
+        <h3>Ruby on Rails Developer</h3>
+        <p class="org">Simply Alliance Software Solutions</p>
+        <ul>
+          <li>Developed and maintained Ruby on Rails applications with a focus on performance, responsiveness, and security across the full SDLC.</li>
+          <li>Designed relational database schemas using PostgreSQL, MySQL, and SQLite3 to support scalable application data models.</li>
+          <li>Implemented CI/CD pipelines with GitHub Actions, integrating RuboCop and Brakeman for automated code quality and security scanning.</li>
+          <li>Tested and validated RESTful APIs using Postman to ensure reliability prior to deployment.</li>
+        </ul>
+      </li>
+      <li>
+        <p class="when">Jul 2016 to Jun 2019 &middot; Ujjain, MP</p>
+        <h3>Bachelor of Science, Computer Science</h3>
+        <p class="org">Future Vision College</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="sub">I am open to Ruby on Rails and backend roles. The quickest way to reach me is email.</p>
+    <a class="mail" href="mailto:pandyasandeep143@gmail.com">pandyasandeep143@gmail.com</a>
+    <div class="btns">
+      <a class="btn primary" href="mailto:pandyasandeep143@gmail.com">Send an email</a>
+      <a class="btn ghost" href="https://linkedin.com/in/sandeep-pandya-89612a274">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/sandeeppandya12">GitHub</a>
+      <!-- <a class="btn ghost" href="Sandeep_Pandya_Rails_Python.pdf">Download resume</a> -->
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  <div class="wrap">Sandeep Pandya, 2026. Hand-built page hosted on GitHub Pages.</div>
+</footer>
+
 </body>
 </html>
